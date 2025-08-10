@@ -1,0 +1,1 @@
+echo -n "SomePassToHash" | openssl dgst -sha256
